@@ -1,0 +1,6 @@
+{
+  "name": "Звонок",
+  "description": "Виджет и расписание уроков 8В (2025–2026): текущее время, обратный отсчёт до звонка и следующие занятия.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

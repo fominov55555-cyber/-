@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Звонок</string>
+
+    <!-- Widgets -->
+    <string name="widget_full_label">Расписание уроков (4×2)</string>
+    <string name="widget_full_description">Текущее время, обратный отсчёт до звонка и список следующих уроков</string>
+    <string name="widget_compact_label">Текущий урок (2×2)</string>
+    <string name="widget_compact_description">Компактный виджет со временем, текущим или следующим уроком и таймером</string>
+    <string name="widget_refresh_cd">Обновить виджет</string>
+    <string name="widget_open_app_cd">Открыть расписание</string>
+    <string name="widget_status_in_lesson">ИДЁТ УРОК</string>
+    <string name="widget_status_break">ПЕРЕМЕНА</string>
+    <string name="widget_status_before">СКОРО НАЧАЛО</string>
+    <string name="widget_status_after">УРОКИ ОКОНЧЕНЫ</string>
+    <string name="widget_status_empty">НЕТ УРОКОВ</string>
+    <string name="widget_empty_hint">Нажмите, чтобы добавить расписание</string>
+    <string name="widget_next_label">ДАЛЕЕ</string>
+
+    <!-- Navigation -->
+    <string name="nav_today">Сейчас</string>
+    <string name="nav_schedule">Расписание</string>
+    <string name="nav_settings">Виджет</string>
+
+    <!-- Common Actions -->
+    <string name="action_add_lesson">Добавить урок</string>
+    <string name="action_edit">Изменить</string>
+    <string name="action_delete">Удалить</string>
+    <string name="action_save">Сохранить</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_close">Закрыть</string>
+    <string name="action_pin_widget">На экран</string>
+    <string name="action_copy_day">Копировать день</string>
+</resources>

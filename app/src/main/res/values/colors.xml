@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Live & status colors -->
+    <color name="widget_live_bg">#2900B887</color>
+    <color name="widget_live_text">#10D49B</color>
+    <color name="widget_break_bg">#2BFF7A3D</color>
+    <color name="widget_break_text">#FF9762</color>
+    <color name="widget_neutral_bg">#228899BB</color>
+    <color name="widget_accent_text">#7E97FF</color>
+
+    <!-- Dark Obsidian theme -->
+    <color name="widget_dark_bg">#E6111622</color>
+    <color name="widget_dark_border">#2EFFFFFF</color>
+    <color name="widget_dark_primary">#F8FAFC</color>
+    <color name="widget_dark_secondary">#A6B1C7</color>
+    <color name="widget_dark_accent">#7E97FF</color>
+    <color name="widget_dark_divider">#1FFFFFFF</color>
+
+    <!-- Light Porcelain theme -->
+    <color name="widget_light_bg">#F2FFFFFF</color>
+    <color name="widget_light_border">#18101828</color>
+    <color name="widget_light_primary">#101828</color>
+    <color name="widget_light_secondary">#56627A</color>
+    <color name="widget_light_accent">#2D4EFF</color>
+    <color name="widget_light_divider">#14101828</color>
+
+    <!-- Indigo Night theme -->
+    <color name="widget_indigo_bg">#EB1E296B</color>
+    <color name="widget_indigo_border">#36A5B4FC</color>
+    <color name="widget_indigo_primary">#FFFFFF</color>
+    <color name="widget_indigo_secondary">#BDC7F7</color>
+    <color name="widget_indigo_accent">#FFBE7A</color>
+    <color name="widget_indigo_divider">#26FFFFFF</color>
+
+    <!-- Emerald Glass theme -->
+    <color name="widget_emerald_bg">#EB0F3A35</color>
+    <color name="widget_emerald_border">#335EEAD4</color>
+    <color name="widget_emerald_primary">#F0FDFA</color>
+    <color name="widget_emerald_secondary">#9CD6CD</color>
+    <color name="widget_emerald_accent">#FDE047</color>
+    <color name="widget_emerald_divider">#26FFFFFF</color>
+</resources>
